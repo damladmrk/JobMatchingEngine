@@ -1,4 +1,4 @@
-# CMPE250 – Freelancer Matching System
+# Freelancer Matching System
 
 This project is a command-driven simulation of a freelancer–customer service platform.
 The program processes textual commands from an input file and produces corresponding outputs in an output file.
@@ -14,17 +14,6 @@ src/
   Customer.java
   User.java
   (other supporting classes)
-
-test/
-  Type1/
-    inputs/
-    outputs/
-  Type2/
-    inputs/
-    outputs/
-  Type3/
-    inputs/
-    outputs/
 
 Compilation
 -----------
