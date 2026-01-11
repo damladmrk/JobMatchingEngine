@@ -1,0 +1,15 @@
+# Java
+*.class
+out/
+
+# IntelliJ
+*.iml
+.idea/
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# tests (DO NOT PUSH)
+test/
